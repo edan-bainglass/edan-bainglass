@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I am a research software engineer at the Paul Scherrer Institute (PSI, Switzerland) working on IT solutions for open science, particularly for applications involving interoperability of open research data (ORD) across experimental/simulation platforms as part of a growing effort towards fully autonomous laboratories to accelerate materials discovery.
+I am a scientist at the Paul Scherrer Institute (PSI, Switzerland) working on IT solutions for open science, particularly for applications involving interoperability of open research data (ORD) across experimental/simulation platforms as part of a growing effort towards fully autonomous laboratories to accelerate materials discovery.
 
 My career has evolved from management and logistics to research, software development (in both academia and industry), and now scientific project management and open science IT solutions design. I am passionate about clean, efficient solutions, intuitive UI/UX, hardware/software integration, lab automation, and collaborative innovation. Academic research honed my analytical problem-solving skills in a flexible environment, while my industry experience in IT solutions for telecommunications reinforced them in product-driven, team-based settings with stricter timelines.
 
