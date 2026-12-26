@@ -8,4 +8,4 @@ Currently, I focus on advancing scientific and IT solutions for the open science
 
 I contribute to the development of the [AiiDA](https://www.aiida.net/) workflow management system, its graphical interface ([AiiDAlab](https://www.aiidalab.net/)), and the [Materials Cloud](https://www.materialscloud.org/home) open research web platform. I am also involved in automating experimental labs and designing experiment/simulation workflows to accelerate materials discovery (see for example my work on the [integration of AiiDA with the Aurora battery testing platform](https://pubs.rsc.org/en/content/articlehtml/2024/ta/d3ta06889g) at Empa, Switzerland).
 
-My goal is to lead a team of IT specialists in designing cutting-edge interfaces that integrate hardware and software, streamline experimental and computational workflows, and leverage robotics, AI, ML, and HPC to enable fully autonomous laboratories.
+My goal is to lead a team of IT specialists in designing cutting-edge interfaces that integrate hardware and software, streamline experimental and computational workflows, and leverage robotics, AI/ML, and HPC to enable fully autonomous laboratories.
